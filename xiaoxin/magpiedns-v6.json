@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "*.bbbbbb.eu.org",
+        "*.eu.org",
+        "*.gggggg.eu.org",
+        "bbbbbb.eu.org",
+        "gggggg.eu.org",
+        "www.bbbbbb.eu.org",
+        "www.gggggg.eu.org"
+      ]
+    }
+  ]
+}
