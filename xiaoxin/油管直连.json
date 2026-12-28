@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "r1---sn-abcdef123.googlevideo.com",
+        "r23---sn-x9z8y7w6.googlevideo.com",
+        "r456---sn-1a2b3c.googlevideo.com",
+        "r789---sn-qwerty123.googlevideo.com",
+        "rr1---sn-ab12cd34.googlevideo.com",
+        "rr12---sn-1234abcd.googlevideo.com",
+        "rr56---sn-xyz789.googlevideo.com",
+        "rr789---sn-qwert098.googlevideo.com"
+      ],
+      "domain_suffix": [
+        "*.googlevideo.com",
+        "googlevideo.com",
+        "r*.googlevideo.com",
+        "rr*.googlevideo.com"
+      ]
+    }
+  ]
+}
